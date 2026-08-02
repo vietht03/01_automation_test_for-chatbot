@@ -1,0 +1,51 @@
+Nút thêm intent
+print("--- BƯỚC 1.1: Đang click vào nút 'Thêm ý định' ---")
+pyautogui.click(x=1872, y=236)
+time.sleep(1)
+---
+Nhập Ý ĐỊNH
+print("--- BƯỚC 1.2: Nhập câu mẫu 'Cho mình hỏi lịch tiêm chủng tuần này' ---")
+pyautogui.click(x=288, y=326) 
+time.sleep(0.5)
+pyperclip.copy("Cho mình hỏi lịch tiêm chủng tuần này")
+pyautogui.hotkey('ctrl', 'v')
+time.sleep(0.5)
+
+print("--- BƯỚC 1.3: Chọn ý định có sẵn 'working_time' ---")
+pyautogui.click(x=1048, y=318) # Click vào ô chọn ý định
+time.sleep(0.5)
+pyperclip.copy("working_time")
+pyautogui.hotkey('ctrl', 'v')
+time.sleep(0.5)
+print("--- BƯỚC 1.3: Chọn kỹ năng AI Training ---")
+pyautogui.click(x=1360, y=331) 
+time.sleep(0.5)
+pyautogui.click(x=1360, y=400) 
+time.sleep(0.5)
+---
+--------------Thêm---------------------- 
+print("--- BƯỚC 1.4: Click Chốt và Lưu ---")
+pyautogui.click(x=1856, y=335)
+time.sleep(0.5)
+pyautogui.click(x=1810, y=973) # Click nút Lưu
+time.sleep(1)
+------------huy+huy khong luu----------------
+pyautogui.click(x=1730, y=973) # Click nút hủy
+time.sleep(1)
+pyautogui.click(x=1072, y=638) # Click nút hủy khong lưu
+time.sleep(1)
+---------nút sửa đổi------------------------
+print("--- BƯỚC 1.1: Đang click nút 'Sửa đổi' (1669, 249) ---")
+pyautogui.click(x=1669, y=249)
+time.sleep(1)
+-------------sửa đổi intent------------
+print("--- BƯỚC 1.2: Nhập dữ liệu thử nghiệm: Câu mẫu mới: \'Cho mình hỏi giờ mở cửa quầy tiêm chủng\'. ---")
+pyautogui.hotkey("ctrl", "a")
+time.sleep(0.5)
+pyperclip.copy('Cho mình hỏi giờ mở cửa quầy tiêm chủng')
+pyautogui.hotkey("ctrl", "v")
+time.sleep(0.5)
+--------'tải lên'--------------
+print("--- BƯỚC 1.1: Đang click nút 'tải lên' (1669, 249) ---")
+pyautogui.click(x=1769, y=249)
+time.sleep(1)
